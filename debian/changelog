@@ -1,3 +1,9 @@
+gooroom-client-server-register (5.0.0+grm5~alpha1) UNRELEASED; urgency=medium
+
+  * Rebuild for gooroom-5.0
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Mon, 01 Dec 2025 18:35:08 +0900
+
 gooroom-client-server-register (4.0.0+grm4u1) unstable; urgency=medium
 
   [ hnc-cjs ]
