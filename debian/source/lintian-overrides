@@ -1,0 +1,4 @@
+gooroom-client-server-register source: no-nmu-in-changelog
+gooroom-client-server-register source: source-nmu-has-incorrect-version-number
+gooroom-client-server-register source: latest-debian-changelog-entry-without-new-date
+gooroom-client-server-register source: unknown-field Original-Maintainer
