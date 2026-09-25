@@ -9,6 +9,14 @@ ConditionPathExists=/etc/gooroom/gooroom-client-server-register/gcsr_auto.conf
 EnvironmentFile=/etc/gooroom/gooroom-client-server-register/gcsr_auto.conf 
 ExecStart=/usr/sbin/gpms-auto-registration.sh
 Type=oneshot
+# systemd 는 Type=oneshot 의 시작 타임아웃 기본값을 무한으로 둔다. 등록 스크립트가
+# 이름 해석 실패로 2초 간격 무한 재시도에 들어가면 이 유닛이 영원히 activating 이고,
+# WantedBy=multi-user.target 이라 multi-user.target 이 절대 서지 못한다.
+# 2026-09-26 실측(bsystem 실단말) = 부팅 미완 3일 17시간 · 누적 CPU 8시간 23분 ·
+# systemctl --failed 는 0건(activating 은 실패로 안 잡힌다).
+# 등록 실패는 등록 기능의 문제이지 단말이 서지 못할 사유가 아니다. 상한을 두면
+# 그 시각에 Result=timeout 으로 failed 가 되어 비로소 눈에 보인다.
+TimeoutStartSec=180
 
 [Install]
 WantedBy=multi-user.target
