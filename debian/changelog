@@ -1,3 +1,10 @@
+gooroom-client-server-register (5.1.0+grm5u1) gooroom-5.0; urgency=medium
+
+  * [#1418] Never trust a root CA learned over the network.
+  * [#1373] Auto-registration no longer blocks boot when the server is unreachable.
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Sat, 03 Oct 2026 18:19:13 +0900
+
 gooroom-client-server-register (5.0.0+grm5u1) gooroom-5.0; urgency=medium
 
   * local package: Release for gooroom-5.0
